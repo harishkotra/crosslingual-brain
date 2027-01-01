@@ -15,7 +15,7 @@
   },
   "keywords": [],
   "author": "Harish Kotra",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "description": "Ask in Telugu or Hindi, get the answer out of your English PDFs. Fully on-device.",
   "dependencies": {
     "@huggingface/transformers": "^4.3.1",
